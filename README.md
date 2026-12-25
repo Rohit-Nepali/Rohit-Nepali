@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **Rohit-Nepali/Rohit-Nepali** is a ✨ _special_ ✨ repo<p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=244e3b&amp;center=false&amp;vCenter=true&amp;width=600&amp;lines=Hi%2C+I%27m+Rohit+Nepali" alt="Hi, I&#39;m Rohit Nepali" />
 </p>
@@ -70,4 +70,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
